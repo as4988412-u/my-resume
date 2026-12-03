@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Hospital | Quality Healthcare</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-icon">✚</span>
+      <span>APEX <small>HOSPITAL</small></span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#contact">Contact</a>
+      <a href="#appointment" class="nav-appointment">Book Appointment</a>
+    </nav>
+  </header>
+
+  <!-- Moving Announcement -->
+  <div class="announcement">
+    <div class="ticker">
+      <span>✚ Quality Healthcare for Every Family</span>
+      <span>✚ Experienced Medical Professionals</span>
+      <span>✚ Your Health, Our Priority</span>
+      <span>✚ Quality Healthcare for Every Family</span>
+    </div>
+  </div>
+
+  <!-- Hero Banner -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO APEX HOSPITAL</p>
+        <h1>Your Health.<br>Our <span>Priority.</span></h1>
+        <p class="hero-description">
+          Compassionate care, modern facilities and a team
+          dedicated to your well-being.
+        </p>
+        <div class="hero-buttons">
+          <a href="#appointment" class="btn-primary">
+            Book Appointment
+          </a>
+          <a href="#services" class="btn-outline">
+            Explore Services
+          </a>
+        </div>
+      </div>
+
+      <div class="slider-controls">
+        <button id="prevSlide" aria-label="Previous image">❮</button>
+        <span id="slideCount">01 / 03</span>
+        <button id="nextSlide" aria-label="Next image">❯</button>
+      </div>
+    </section>
+
+    <!-- Placeholder sections for later lessons -->
+    <section class="placeholder" id="about">
+      <h2>About Apex Hospital</h2>
+      <p>We are committed to compassionate patient care.</p>
+    </section>
+
+    <section class="placeholder" id="services">
+      <h2>Our Medical Services</h2>
+      <p>More services will be added in the next step.</p>
+    </section>
+
+    <section class="placeholder" id="doctors">
+      <h2>Meet Our Doctors</h2>
+      <p>Our doctor profiles will be added here.</p>
+    </section>
+
+    <section class="placeholder" id="appointment">
+      <h2>Book an Appointment</h2>
+      <p>We will build the appointment form in a later step.</p>
+    </section>
+
+    <footer id="contact">
+      <p>© 2026 Apex Hospital. Demo website for learning.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+  
+<section class="about-section" id="about">
+  <div class="about-image">
+    <img
+      src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=85"
+      alt="Medical professional providing patient care"
+    />
+    <div class="experience-card">
+      <h3>Patient First</h3>
+      <p>Care with compassion</p>
+    </div>
+  </div>
+
+  <div class="about-content">
+    <p class="section-label">ABOUT OUR HOSPITAL</p>
+
+    <h2>Advanced Healthcare With A Human Touch</h2>
+
+    <p class="about-description">
+      At Apex Hospital, our focus is on compassionate care,
+      modern medical facilities and helping every patient
+      make informed healthcare decisions.
+    </p>
+
+    <div class="about-features">
+      <div>✓ Patient-focused care</div>
+      <div>✓ Modern medical facilities</div>
+      <div>✓ Dedicated healthcare team</div>
+      <div>✓ Convenient appointments</div>
+    </div>
+
+    <a href="#services" class="about-btn">
+      Explore Our Services →
+    </a>
+  </div>
+</section>
+
+<section class="doctors-section" id="doctors">
+  <div class="doctors-heading">
+    <p class="section-label">MEET OUR SPECIALISTS</p>
+    <h2>Our Expert Doctors</h2>
+    <p>Dedicated professionals focused on compassionate patient care.</p>
+  </div>
+
+  <div class="doctors-grid">
+
+    <div class="doctor-card">
+      <img
+        src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=85"
+        alt="Doctor profile"
+      >
+      <div class="doctor-info">
+        <h3>Dr. Rahul Sharma</h3>
+        <p class="doctor-specialty">Cardiologist</p>
+        <p>Heart care and cardiovascular consultations.</p>
+        <a href="#appointment" class="doctor-btn">Book Appointment</a>
+      </div>
+    </div>
+
+    <div class="doctor-card">
+      <img
+        src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=85"
+        alt="Doctor profile"
+      >
+      <div class="doctor-info">
+        <h3>Dr. Priya Verma</h3>
+        <p class="doctor-specialty">General Physician</p>
+        <p>General health consultations and patient care.</p>
+        <a href="#appointment" class="doctor-btn">Book Appointment</a>
+      </div>
+    </div>
+
+    <div class="doctor-card">
+      <img
+        src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=85"
+        alt="Doctor profile"
+      >
+      <div class="doctor-info">
+        <h3>Dr. Amit Kumar</h3>
+        <p class="doctor-specialty">Neurologist</p>
+        <p>Consultations for brain and nervous system care.</p>
+        <a href="#appointment" class="doctor-btn">Book Appointment</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="appointment-section" id="appointment">
+  <div class="appointment-info">
+    <p class="section-label">BOOK AN APPOINTMENT</p>
+    <h2>Your Health Deserves The Best Care</h2>
+    <p>
+      Request an appointment with our healthcare team.
+      Fill in your details and choose your preferred date.
+    </p>
+
+    <div class="appointment-point">
+      <span>✓</span> Easy appointment requests
+    </div>
+    <div class="appointment-point">
+      <span>✓</span> Choose your preferred department
+    </div>
+    <div class="appointment-point">
+      <span>✓</span> Patient-focused care
+    </div>
+  </div>
+
+  <form class="appointment-form" id="appointmentForm">
+    <h3>Book Your Visit</h3>
+    <p class="form-subtitle">Please enter your details below.</p>
+
+    <div class="form-group">
+      <label for="patientName">Full Name</label>
+      <input
+        type="text"
+        id="patientName"
+        name="patientName"
+        placeholder="Enter your full name"
+        required
+      >
+    </div>
+
+    <div class="form-group">
+      <label for="patientPhone">Mobile Number</label>
+      <input
+        type="tel"
+        id="patientPhone"
+        name="patientPhone"
+        placeholder="10-digit mobile number"
+        pattern="[6-9][0-9]{9}"
+        maxlength="10"
+        inputmode="numeric"
+        required
+      >
+    </div>
+
+    <div class="form-group">
+      <label for="department">Select Department</label>
+      <select id="department" name="department" required>
+        <option value="">Choose a department</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="General Medicine">General Medicine</option>
+        <option value="Neurology">Neurology</option>
+        <option value="Pediatrics">Pediatrics</option>
+        <option value="Orthopedics">Orthopedics</option>
+        <option value="Diagnostics">Diagnostics</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="appointmentDate">Preferred Date</label>
+      <input
+        type="date"
+        id="appointmentDate"
+        name="appointmentDate"
+        required
+      >
+    </div>
+
+    <div class="form-group">
+      <label for="patientMessage">Message (Optional)</label>
+      <textarea
+        id="patientMessage"
+        name="patientMessage"
+        rows="3"
+        placeholder="Any additional information"
+      ></textarea>
+    </div>
+
+    <button type="submit" class="submit-appointment">
+      Request Appointment →
+    </button>
+
+    <p class="form-note" id="formMessage" aria-live="polite">
+      Demo form: no appointment is confirmed automatically.
+    </p>
+  </form>
+</section>
+
+<footer class="main-footer" id="contact">
+
+  <div class="footer-container">
+
+    <!-- Hospital Information -->
+    <div class="footer-column footer-about">
+      <a href="#home" class="footer-logo">
+        <span>✚</span> APEX HOSPITAL
+      </a>
+
+      <p>
+        Compassionate care, modern facilities and
+        a commitment to better healthcare for everyone.
+      </p>
+
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/" target="_blank"
+           rel="noopener noreferrer" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/" target="_blank"
+           rel="noopener noreferrer" aria-label="Instagram">ig</a>
+        <a href="https://www.linkedin.com/" target="_blank"
+           rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#services">Our Services</a>
+      <a href="#doctors">Our Doctors</a>
+      <a href="#appointment">Book Appointment</a>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-column">
+      <h3>Our Services</h3>
+      <a href="#services">Cardiology</a>
+      <a href="#services">General Medicine</a>
+      <a href="#services">Neurology</a>
+      <a href="#services">Pediatrics</a>
+      <a href="#services">Diagnostics</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column footer-contact">
+      <h3>Contact Us</h3>
+      <p>⌖ Hospital address goes here</p>
+      <p>☎ Add hospital phone number</p>
+      <p>✉ Add hospital email address</p>
+      <a href="#appointment" class="footer-cta">
+        Request Appointment →
+      </a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Apex Hospital. Demo website for learning.</p>
+    <a href="#home">Back to Top ↑</a>
+  </div>
+
+</footer>
+
+</body>
+</html>
